@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#101d33">
+<meta name="description" content="AI Transformation de 30X para Control+. Un piloto para medir qué pasa entre la calificación y la matrícula.">
+<title>Control+ × 30X | AI Transformation</title>
+<style>
+:root{--navy:#101d33;--navy2:#182b49;--paper:#f8f9fc;--ink:#142239;--muted:#475570;--line:#dce4ef;--blue:#244fc6;--lime:#dfff80;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+h1,h2,h3,p{margin-top:0}
+h1,h2{letter-spacing:-.052em;line-height:1.06}
+h1{font-size:clamp(2.65rem,6vw,5.5rem);margin-bottom:1.25rem;max-width:11ch}
+h2{font-size:clamp(2rem,4.25vw,3.65rem);margin-bottom:.85rem;max-width:19ch}
+h3{letter-spacing:-.022em;line-height:1.25;margin-bottom:.45rem}
+p,a,td{overflow-wrap:break-word}
+a{color:var(--blue);text-underline-offset:.23em}
+a:focus-visible,summary:focus-visible{outline:3px solid #325dd4;outline-offset:5px}
+.dark a:focus-visible{outline-color:var(--lime)}
+.wrap{width:min(1140px,calc(100% - 56px));margin-inline:auto}
+.dark{background:var(--navy);color:var(--white)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #354666;gap:1.5rem}
+.brand{display:flex;align-items:center;gap:.85rem;font-size:1.08rem;font-weight:780;white-space:nowrap}
+.brand img{width:58px;height:auto;display:block}
+.brand span:first-of-type{color:#a5b1c8}
+.nav nav{display:flex;flex-wrap:wrap;gap:clamp(.6rem,3vw,1.55rem);font-size:.89rem}
+.nav a{color:#e7ebf4;text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr .9fr;align-items:center;gap:clamp(1.8rem,6vw,5.2rem);padding-block:clamp(3rem,7vw,6.4rem)}
+.kicker{font-size:.75rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:.8rem}
+.dark .kicker,.accent{color:var(--lime)}
+.lead{max-width:38rem;font-size:clamp(1rem,2vw,1.2rem);color:#cfdaec;margin-bottom:1.4rem}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;color:var(--navy);background:var(--lime);min-height:47px;padding:.7rem 1.05rem;border-radius:.4rem;font-weight:770;text-decoration:none}
+.button:hover{background:#edffb8}
+.figure{margin:0;overflow:hidden;border:1px solid #3c5074;border-radius:.75rem;background:var(--navy2)}
+.technical{position:relative;min-height:280px;display:grid;place-items:center;isolation:isolate;overflow:hidden;background:linear-gradient(125deg,#203e6b,#0e1729)}
+.technical img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center;z-index:-1}
+.technical::after{position:absolute;inset:42% 0 0;content:"";background:linear-gradient(transparent,#0e1729dd);z-index:-1}
+.technical span{align-self:end;justify-self:start;color:#fff;margin:.95rem 1.2rem;font-size:.91rem;font-weight:680}
+.figure figcaption{padding:1rem 1.2rem;color:#dae2f0;font-size:.94rem}
+.figure figcaption a{color:#dae2f0}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0;padding:0 0 2rem;gap:.7rem}
+.flow li{padding:.75rem 1rem;border-left:2px solid #6a8bea;background:#1a2b48;color:#d1def4;font-size:.87rem}
+.flow strong{display:block;color:#fff;font-size:1rem}
+section{padding:clamp(2.8rem,6vw,5rem) 0;border-bottom:1px solid var(--line)}
+.intro{max-width:48rem;font-size:1.07rem;color:var(--muted)}
+.cards,.steps{display:grid;gap:1rem;margin-top:1.5rem}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card,details{background:var(--white);border:1px solid var(--line);padding:clamp(1rem,2.6vw,1.65rem);border-radius:.65rem}
+.card p:last-child,details p:last-child{margin-bottom:0}
+.stat{font-size:clamp(2.3rem,5vw,4rem);line-height:1;font-weight:800;letter-spacing:-.055em;color:var(--blue);margin-bottom:.65rem}
+.card p,details p{color:var(--muted)}
+.card a,details a{font-size:.92rem}
+summary{cursor:pointer;font-weight:750}
+details p{margin:.75rem 0 0}
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(1.7rem,5vw,4rem)}
+.stack{display:grid;gap:.65rem}
+.stack details{padding:.9rem 1rem}
+.cta{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1.5rem;border-radius:.75rem;padding:clamp(1.35rem,4vw,3rem);margin-top:2.4rem}
+.cta h2{font-size:clamp(1.7rem,3.8vw,3rem)}
+.cta p{color:#d6e0f0;margin-bottom:0}
+.cta .kicker{margin-bottom:.75rem}
+.cta .fine{font-size:.88rem;margin-top:.7rem}
+footer{padding:1.65rem 0 2.1rem;color:var(--muted);font-size:.88rem}
+@media(max-width:800px){.wrap{width:calc(100% - 38px)}.hero,.split{grid-template-columns:1fr}.hero h1{max-width:14ch}.technical{min-height:265px}.steps{grid-template-columns:1fr}}
+@media(max-width:520px){.nav{align-items:flex-start;flex-direction:column;padding:1rem 0;gap:.7rem}.flow,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr}.cta{grid-template-columns:1fr}.technical{min-height:220px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="dark">
+  <div class="wrap nav">
+    <div class="brand"><img src="https://framerusercontent.com/images/plKdkblus7WHMAC87JhoWVbrM84.webp?height=515&amp;width=1500" alt="30X" width="58" height="20"><span aria-hidden="true">×</span><span>Control+</span></div>
+    <nav aria-label="Secciones de la propuesta"><a href="#piloto">Piloto</a><a href="#casos">Casos</a><a href="#programa">Programa</a><a href="#reserva">Reserva</a></nav>
+  </div>
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">AI Transformation · Enero 2027</p>
+      <h1>Del prospecto calificado a <span class="accent">la matrícula</span></h1>
+      <p class="lead">Suiler, lleva tu próximo lanzamiento a AI Transformation. Mide qué pasa después de calificar al prospecto y decide dónde conviene automatizar, integrar o desarrollar con tu equipo.</p>
+      <a class="button" href="#piloto">Ver el piloto para Control+</a>
+    </div>
+    <figure class="figure">
+      <div class="technical">
+        <img src="assets/control-practica.webp" alt="Ingeniero de Control+ trabajando con un PLC y equipos de automatización industrial" width="760" height="510" fetchpriority="high">
+        <span>Formación práctica en automatización industrial</span>
+      </div>
+      <figcaption>La Semana de la Automatización Industrial de Control+ es un buen punto de partida para diseñar un piloto. <a href="https://escuelacontrolmas.com/sai-nov26-l1-org/?src=org">Ver el lanzamiento</a></figcaption>
+    </figure>
+  </div>
+  <ol class="wrap flow" aria-label="Flujo comercial que propone medir el piloto">
+    <li><strong>Lanzamiento</strong>Clase abierta o taller</li>
+    <li><strong>Calificación</strong>ManyChat y Pancake</li>
+    <li><strong>Seguimiento</strong>Asesor y CRM</li>
+    <li><strong>Matrícula</strong>Conversión y costo</li>
+  </ol>
+</header>
+<main class="wrap">
+  <section id="piloto">
+    <h2>Qué probar en tu próximo lanzamiento</h2>
+    <p class="intro">Control+ ya ofrece programas de PLC, automatización industrial y diseño eléctrico. Con la calificación que ya tienen, el paso útil es saber quién recibe seguimiento, cuánto tarda y qué termina en inscripción. <a href="https://escuelacontrolmas.com/programas/">Programas de Control+</a></p>
+    <div class="steps">
+      <article class="card"><h3>Levantar una línea base</h3><p>Elige un solo programa. Usa el lanzamiento anterior para ver cuántos calificados recibieron seguimiento y cuántos terminaron en matrícula.</p></article>
+      <article class="card"><h3>Asignar el siguiente paso</h3><p>Prueba cuándo pasar un caso al asesor y qué información necesita recibir. Revisa qué eventos vale la pena integrar con ActiveCampaign.</p></article>
+      <article class="card"><h3>Decidir qué escalar</h3><p>Compara conversión de calificados a matrícula, tiempo hasta el primer contacto y costo por matrícula. Evalúa con esos datos qué mejorar con el software existente y qué merece desarrollo propio.</p></article>
+    </div>
+  </section>
+  <section id="casos">
+    <h2>Dos lanzamientos que vale la pena mirar</h2>
+    <p class="intro">Son referencias de formación digital publicadas por Manychat. Los datos corresponden a registros a eventos. En Control+ la medición seguiría hasta la matrícula.</p>
+    <div class="cards">
+      <article class="card">
+        <p class="stat">+522 %</p>
+        <h3>Mindvalley</h3>
+        <p>Aumentó los registros a sus masterclasses gratuitas tras simplificar el paso de un mensaje de Instagram al registro.</p>
+        <a href="https://manychat.com/blog/success-stories/mindvalley/">Leer el caso de Mindvalley</a>
+      </article>
+      <article class="card">
+        <p class="stat">55,6 %</p>
+        <h3>The Pinterest Lab</h3>
+        <p>Esa proporción de los registros al webinar vino de flujos de chat. El desglose ayudó a identificar cuánto aportaba ese canal al lanzamiento.</p>
+        <a href="https://manychat.com/blog/success-stories/jenna-kutcher/">Leer el caso de The Pinterest Lab</a>
+      </article>
+    </div>
+  </section>
+  <section id="programa" class="split">
+    <div>
+      <h2>Qué te llevas a Control+</h2>
+      <p class="intro">AI Transformation trabaja el diagnóstico, los roles, la gobernanza y la decisión de construir o comprar. El entregable es una hoja de ruta de IA con un plan de 90 días. <a href="https://30x.com/ai-transformation">Ver el enfoque de 30X</a></p>
+    </div>
+    <div class="stack">
+      <details open><summary>Un caso con métricas y responsables</summary><p>Define una persona dueña del flujo, una línea base y una meta que puedas revisar con el equipo al cerrar el lanzamiento.</p></details>
+      <details><summary>Un criterio para el equipo técnico</summary><p>Deja por escrito qué evento necesita cada herramienta, qué datos puede usar y qué condición tendría que cumplir el piloto para justificar desarrollo.</p></details>
+      <details><summary>Un plan para los 90 días siguientes</summary><p>Ordena qué medir primero, cuándo evaluar los resultados y qué proyectos considerar después de tener evidencia.</p></details>
+    </div>
+  </section>
+  <aside class="cta dark" id="reserva" aria-labelledby="reserve-title">
+    <div>
+      <p class="kicker">Black Friday · Cohorte de enero 2027</p>
+      <h2 id="reserve-title">USD 2.000 en total</h2>
+      <p>La condición aplica al hacer la reserva el 30 de noviembre de 2026. El abono se descuenta del valor total.</p>
+      <p class="fine" id="payment-note">El enlace de pago está en el correo de la propuesta.</p>
+    </div>
+    <a class="button" id="payment" rel="noreferrer" href="mailto:ricardo@30x.com?subject=Reserva%20Control%2B%20%E2%80%94%20AI%20Transformation">Escribirle a Ricardo</a>
+  </aside>
+</main>
+<footer class="wrap">Propuesta de 30X para Control+ · AI Transformation for Enterprises</footer>
+<script>
+(async () => {
+  const checkout = new URLSearchParams(window.location.hash.slice(1)).get("reserva");
+  if (!checkout || !window.crypto?.subtle) return;
+  try {
+    const url = new URL(checkout);
+    if (url.origin !== "https://checkout.stripe.com" || !url.pathname.startsWith("/g/pay/cs_live_")) return;
+    const bytes = new TextEncoder().encode(checkout);
+    const digest = await window.crypto.subtle.digest("SHA-256", bytes);
+    const hex = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, "0")).join("");
+    if (hex !== "7c4ff0869766e946503cb0675ccf68d1174ce086dc3a4398fb82c97d22fae4c1") return;
+    const button = document.getElementById("payment");
+    button.href = url.href;
+    button.textContent = "Hacer la reserva en Stripe";
+    document.getElementById("payment-note").textContent = "Confírmale a Ricardo una vez se complete el abono.";
+  } catch {
+    // El contacto por correo sigue disponible cuando el enlace no es válido.
+  }
+})();
+</script>
+</body>
+</html>
